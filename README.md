@@ -31,4 +31,4 @@ Flutter · React · Firebase · Git · GitHub · Figma
 
 ## Links
 
-[X](https://x.com/peti_en) · [GitHub](https://github.com/mun-o2)
+[X](https://x.com/peti_en) 
