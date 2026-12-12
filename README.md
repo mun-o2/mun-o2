@@ -11,7 +11,7 @@
 **[share me](https://github.com/mun-o2/hakocha)**  
 友人とプロフィールを交換できるモバイルアプリ
 
-**[nook.]([https://github.com/Justhiro55/living-room](https://nook-lp.netlify.app/)**  
+**[nook.](https://nook-lp.netlify.app/)**  
 スケジュールを箱庭で可視化するアプリ
 
 **[FUNIF](https://mitsuba-blush.vercel.app/)**  
